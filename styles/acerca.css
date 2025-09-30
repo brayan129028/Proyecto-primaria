@@ -1,0 +1,229 @@
+/* Estilos Generales */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navegación */
+nav {
+    background-color: #004d99; /* Azul oscuro */
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffcc00; /* Amarillo */
+}
+
+/* Estilos de las Secciones */
+section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Sección 1: Historia */
+.seccion-principal {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 0; /* Elimina padding para que la imagen ocupe todo el espacio */
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.texto-principal {
+    background-color: #2f78d1f0;
+    color: rgb(255, 255, 255);
+    padding: 3rem;
+    border-radius: 8px;
+}
+
+.texto-principal h1 {
+    font-size: 3rem;
+    margin-top: 0;
+}
+
+.imagen-principal {
+    flex: 1;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.imagen-principal img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+/* Sección 2: Misión y Visión */
+.seccion-mision {
+    text-align: center;
+}
+
+.mision-vision-container {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.mision-container, .vision-container {
+    background-color: #e6f2ff;
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: left;
+    flex: 1;
+}
+
+.mision-container h2, .vision-container h2 {
+    color: #004d99;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+/* Sección 3: Valores */
+.seccion-valores {
+    text-align: center;
+}
+
+.seccion-valores h2 {
+    color: #004d99;
+    font-size: 2.5rem;
+}
+
+.contenedor-valores {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.valor {
+    background-color: #e6f2ff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    width: 180px; /* Ancho fijo para las columnas */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.icono-valor {
+    width: 50px;
+    height: 50px;
+    background-color: #004d99;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    /* Puedes reemplazar con un icono SVG o imagen */
+}
+
+.valor h3 {
+    font-size: 1.2rem;
+    color: #004d99;
+    margin: 0.5rem 0;
+}
+
+.icono-valor-contenedor {
+    width: 60px;
+    height: 60px;
+    background-color: #004d99; /* El color azul oscuro del círculo */
+    border-radius: 50%;
+    display: flex; /* Usamos flexbox para centrar el ícono */
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 1rem; /* Margen para centrar y separar del texto */
+}
+
+.icono-valor-contenedor i {
+    color: white; /* El color del ícono (blanco) */
+    font-size: 2.5rem; /* Tamaño del ícono */
+}
+
+/* También, asegúrate de que el estilo del contenedor .valor tenga un margen inferior */
+.valor {
+    /* ... (los estilos que ya tenías) */
+    margin-bottom: 2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ====== CONTACTO ESTILO ====== */
+.contacto-estilo {
+    background: #d6ecfa; /* azul clarito */
+    color: #333;
+    padding: 40px 20px;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+.contacto-estilo h2 {
+    font-family: 'Merriweather', cursive;
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #0a3d62;
+}
+
+.info-contacto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px 0;
+    font-size: 1.1rem;
+}
+
+.info-contacto i {
+    font-size: 1.5rem;
+    margin-right: 12px;
+    color: #0a3d62; /* azul oscuro */
+}
+
+.info-contacto a {
+    color: #0a3d62;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.info-contacto a:hover {
+    text-decoration: underline;
+}

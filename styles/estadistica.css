@@ -1,0 +1,23 @@
+body { font-family: Arial, sans-serif; }
+        .estadistica-container { 
+            width: 80%; 
+            margin: 20px auto; 
+            border: 1px solid black; 
+            padding: 20px; 
+            background-color: #f9f9f9;
+        }
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 20px; 
+            font-size: 12px;
+        }
+        th, td { 
+            border: 1px solid black; 
+            padding: 4px; 
+            text-align: center; 
+        }
+        th { 
+            background-color: #f2f2f2; 
+            font-weight: bold;
+        }

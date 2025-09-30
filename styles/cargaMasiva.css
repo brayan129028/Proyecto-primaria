@@ -1,0 +1,167 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+    text-align: center;
+}
+
+body:before {
+    content: '';
+    height: 100%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.container {
+    max-width: 590px;   /* antes 700px */
+    display: inline-block;
+    vertical-align: middle;
+    background: #fff;
+    padding: 20px 25px;  /* antes 40px 30px */
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2em;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+.mensaje {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-size: 0.95em;
+    border: 1px solid transparent;
+}
+
+.exito {
+    background-color: #eafaf1;
+    color: #1e7e34;
+    border-color: #c3e6cb;
+}
+
+.error {
+    background-color: #fbeaea;
+    color: #b71c1c;
+    border-color: #f5c6cb;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fafafa;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="file"]:hover {
+    border-color: #5246a1;
+    box-shadow: 0 0 6px rgba(127, 137, 206, 0.3);
+}
+
+/* ==== Botón Procesar Archivo ==== */
+button {
+    background: #1AAB8A;
+    color: #fff;
+    border: none;
+    position: relative;
+    height: 60px;
+    font-size: 1.2em;
+    padding: 0 2em;
+    cursor: pointer;
+    transition: 800ms ease all;
+    outline: none;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #fff;
+    color: #6bc3d3;
+}
+
+button:before, button:after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 2px;
+    width: 0;
+    background: #5be0b4;
+    transition: 400ms ease all;
+}
+
+button:after {
+    right: inherit;
+    top: inherit;
+    left: 0;
+    bottom: 0;
+}
+
+button:hover:before, button:hover:after {
+    width: 100%;
+    transition: 800ms ease all;
+}
+
+/* ==== Link inferior ==== */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #682a80;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #c843c4;
+    text-decoration: underline;
+}
+
+a i {
+    margin-right: 8px;   /* espacio entre icono y texto */
+    color: inherit;      /* usa el mismo color que el link */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.guia-csv img {
+    max-width: 400px; /* tamaño máximo */
+    height: auto;     /* mantiene proporción */
+    margin: 10px 0;   /* separa un poco las imágenes */
+    border: 1px solid #ccc; /* opcional, marco ligero */
+    border-radius: 5px; /* esquinas redondeadas */
+}

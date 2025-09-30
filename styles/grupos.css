@@ -1,0 +1,167 @@
+/* Fondo y tipografía */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(to bottom, #fceabb, #f8b500);
+    margin: 40px;
+    color: #333;
+}
+
+/* Encabezado */
+h2 {
+    text-align: center;
+    color: #d63384;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+h2 small {
+    display: block;
+    font-size: 0.85em;
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+/* Buscador */
+#busqueda {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    width: 60%;
+    max-width: 400px;
+    font-size: 16px;
+    border: 2px solid #ff9f43;
+    border-radius: 8px;
+    background-color: #fff3cd;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+    background-color: #4dabf7;
+    color: white;
+}
+
+thead th {
+    padding: 12px;
+    text-align: left;
+    font-size: 15px;
+}
+
+tbody td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+/* Fila hover */
+tbody tr:hover {
+    background-color: #f1f9ff;
+}
+
+/* Botones generales */
+button.btn {
+    font-size: 13px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Generar matrícula */
+.btn-generar {
+    background-color: #51cf66;
+    color: white;
+}
+
+.btn-generar:hover {
+    background-color: #38b000;
+    transform: scale(1.05);
+}
+
+/* Eliminar matrícula */
+.btn-eliminar {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+.btn-eliminar:hover {
+    background-color: #fa5252;
+    transform: scale(1.05);
+}
+
+/* Formularios en celdas */
+form {
+    display: inline-block;
+    margin: 0;
+}
+
+.btn {
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-generar {
+    background-color: #28a745;
+}
+
+.btn-generar:hover {
+    background-color: #218838;
+}
+
+.btn-eliminar {
+    background-color: #dc3545;
+}
+
+.btn-eliminar:hover {
+    background-color: #c82333;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #4a4a4a;
+    padding: 15px 30px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: 25px;
+    transition: color 0.3s, transform 0.2s;
+}
+
+.nav-links a:hover {
+    color: #ffcc00;
+    transform: scale(1.05);
+}

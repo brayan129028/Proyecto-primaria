@@ -1,0 +1,132 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+    font-family: Arial, sans-serif;
+    background: #9ce0e7; /* Gris claro */
+    /* background: #fdf6e3;  Cremita elegante (opcional, si prefieres este tono) */
+    
+    /* Aquí luego agregas tu imagen */
+     background-image: url("../img/678.jpeg"); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* ====== TÍTULO ====== */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 28px;
+    text-align: center;
+    color: #1e3c72;
+    margin-bottom: 20px;
+}
+
+/* ====== LINK ====== */
+a {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #121415;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ====== CONTENEDOR FORMULARIO ====== */
+form {
+    background: #2c2c2c;               
+    padding: 25px;
+    border-radius: 3px;
+    width: 100%;
+    max-width: 350px;                 
+    color: white;
+    position: relative;
+    box-shadow: 8px 8px 0px #555;     
+    overflow: hidden;
+}
+
+/* ====== FRANJA DIAGONAL ====== */
+form::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 50%;
+    height: 41px;
+    background: #444;                 
+    transform: rotate(-10deg);
+}
+
+/* ====== CAMPOS ====== */
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #ddd;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: none;
+    border-radius: 0;          
+    background: #fff;
+    color: #333;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border: 1px solid #aaa;
+}
+
+/* ====== BOTÓN ====== */
+button {
+    margin-top: 20px;
+    width: 100%;
+    background: #b5b5b5;
+    color: black;
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+    border-radius: 0;          
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #9d9d9d;
+}
+
+/* ====== MENSAJES ====== */
+.mensaje {
+    background: #3c763d;
+    color: #dff0d8;
+    padding: 10px;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.error {
+    background: #a94442;
+    color: #f2dede;
+    padding: 10px;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+

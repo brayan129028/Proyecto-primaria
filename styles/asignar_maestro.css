@@ -1,0 +1,130 @@
+/* ====== GENERAL ====== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #333;
+}
+
+/* ====== CONTENEDOR PRINCIPAL ====== */
+.container {
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* ====== TÍTULO ====== */
+.container h1 {
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #0d47a1;
+}
+
+/* ====== MENSAJES ====== */
+.mensaje {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.mensaje.exito {
+    background-color: #c8e6c9;
+    color: #256029;
+    border: 1px solid #81c784;
+}
+
+.mensaje.error {
+    background-color: #ffcdd2;
+    color: #b71c1c;
+    border: 1px solid #e57373;
+}
+
+/* ====== FORMULARIO ====== */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #1565c0;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #90caf9;
+    border-radius: 8px;
+    font-size: 16px;
+    background: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+select:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 5px rgba(25, 118, 210, 0.5);
+}
+
+/* ====== ENLACES ====== */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #1976d2;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0d47a1;
+}
+
+/* ====== BOTONES ====== */
+.button-29 {
+    display: inline-block;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Variantes de color */
+.button-blue {
+    background: #1976d2;
+    color: #fff;
+}
+.button-blue:hover {
+    background: #0d47a1;
+}
+
+.button-orange {
+    background: #ff9800;
+    color: #fff;
+}
+.button-orange:hover {
+    background: #e65100;
+}
+
+.button-purple {
+    background: linear-gradient(135deg, #b388eb, #9575cd);
+    color: #fff;
+}
+.button-purple:hover {
+    background: linear-gradient(135deg, #7e57c2, #5e35b1);
+}

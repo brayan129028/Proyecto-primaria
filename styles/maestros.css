@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('../img/benito.png');
+    /* Cambia esta ruta si tu imagen está en otra carpeta */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: 25px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffcc00;
+}
+
+/* CONTENIDO alineado a la izquierda */
+.contenido {
+    background-color: rgba(174, 172, 172, 0.477);
+    padding: 60px 30px;
+    width: 500px;
+    margin: 100px 0 0 80px;
+    /* alineación izquierda */
+    border-radius: 20px;
+    text-align: left;
+    color: #333;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    animation: aparecer 1s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TIPOGRAFÍA */
+h1 {
+    font-size: 40px;
+    color: #004aad;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #007f3f;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+/* BOTÓN */
+button,
+.boton-login {
+    padding: 10px 20px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.boton-login:hover,
+button:hover {
+    background-color: #0055aa;
+}
+
